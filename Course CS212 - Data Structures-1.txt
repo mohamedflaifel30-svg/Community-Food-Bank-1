@@ -1,0 +1,13 @@
+Course: CS212 - Data Structures
+Project Title: Communty Food Bank
+Registered Practical Section: #CRN 7166 
+Team ID / Number: 16
+Student Name: 	Mohamed Sameh flaifel
+Student University ID: 200079686 
+Team Members: 200064998	Moamen Mohamed Ramadan Ibrahim Youssef
+              200065409	Mohamed Wael Arafa
+              200067728	Ahmed Atef Ibrahim
+              200082393	Ziad Tarek Sayed Ahmed
+              200079686	Mohamed Sameh flaifel
+              200083683	Arwa Hammam Abdel-Moez Ali
+Project URL: https://github.com/mohamedflaifel30-svg/Community-Food-Bank-1
